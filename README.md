@@ -1,18 +1,9 @@
-# Program to illustrate different data types
 
-a = 10
-b = 'A'
-c = 10.5
-d = "Python Programming"
 
-print("Integer value:", a)
-print("Data type:", type(a))
+print("5 + 3 * 2 =", 5 + 3 * 2)
 
-print("Character value:", b)
-print("Data type:", type(b))
+print("2 * 3 ** 2 =", 2 * 3 ** 2)
 
-print("Float value:", c)
-print("Data type:", type(c))
+print("2 * 3 * 2 =", 2 * 3 * 2)
 
-print("String value:", d)
-print("Data type:", type(d))
+print("(2 * 3) * 2 =", (2 * 3) * 2)
